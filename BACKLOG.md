@@ -2,7 +2,12 @@
 
 ## TASK: Scaffold the hvac Python package
 
-**State:** [ ]
+**State:** [DONE]
+
+**Result:**
+- Branch: feature/pkg-scaffold
+- Files: hvac/__init__.py, hvac/__main__.py, tests/test_smoke.py, requirements.txt
+- Tests: 2 passing
 
 **Description:**
 Set up the project skeleton: empty `hvac/__init__.py` with version string, a placeholder `hvac/__main__.py` entry point that prints a banner, `requirements.txt` (just pytest), and a single smoke test that the package imports.
