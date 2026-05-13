@@ -1,0 +1,26 @@
+# Append these to your project's .gitignore (rename this file or copy lines in).
+# Renamed to gitignore.template because the workspace sandbox blocks .gitignore writes.
+
+# AI engineer artifacts
+.ai-engineer.log
+.ai-engineer-runs.log
+
+# Secrets — never commit
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.keystore
+*credentials*
+*secret*
+id_rsa
+id_rsa.*
+service-account*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
