@@ -21,7 +21,12 @@ Set up the project skeleton: empty `hvac/__init__.py` with version string, a pla
 
 ## TASK: Implement cooling load calculator
 
-**State:** [ ]
+**State:** [DONE]
+
+**Result:**
+- Branch: feature/cooling-calc
+- Files: hvac/calc.py, tests/test_calc.py
+- Tests: 16 new (18 total), all passing
 
 **Description:**
 Add `hvac/calc.py` with a pure function `compute_cooling_load(length_m, width_m, height_m, insulation, climate, occupants)` returning a dict with `btu_per_hour` and `recommended_tons`. Insulation is one of `{"poor","average","good"}`. Climate is one of `{"temperate","hot","very_hot"}`. The formula multiplies room volume by a base factor, applies insulation and climate multipliers, then adds 600 BTU/hr per occupant. 12000 BTU/hr = 1 ton.
