@@ -42,7 +42,7 @@ Add `hvac/calc.py` with a pure function `compute_cooling_load(length_m, width_m,
 
 ## TASK: Wire calc to CLI with JSON output, write README
 
-**State:** [ ]
+**State:** [WIP]
 
 **Description:**
 Update `hvac/__main__.py` so `python -m hvac calc --length 5 --width 4 --height 3 --insulation average --climate hot --occupants 2` prints a human-readable summary; with `--json`, prints the dict as JSON to stdout. Then write a README with install, usage, and 3 example invocations.
